@@ -1,0 +1,20 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "debug",
+      "type": "lldb",
+      "request": "launch",
+      "targetCreateCommands": ["target create ${workspaceFolder}/build/debug/colosseum"],
+      "processCreateCommands": ["process launch -w ${workspaceFolder} -- ${input:args}"],
+      "preLaunchTask": "build-debug"
+    }
+  ],
+  "inputs": [
+    {
+      "id": "args",
+      "type": "promptString",
+      "description": "colosseum arguments"
+    }
+  ]
+}
